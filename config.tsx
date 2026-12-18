@@ -117,10 +117,4 @@ export const projects: ProjectType[] = [
     href: "https://webide-linux.vercel.app",
     techstack: [],
   },
-  {
-    title: "Rein",
-    description: "A cross-platform remote desktop tool that lets users view and control a host computer over a local network through a browser, with touch input, keyboard, gamepad, clipboard and file sharing.",
-    source: "https://github.com/AOSSIE-Org/Rein",
-    techstack: [],
-  },
 ]
